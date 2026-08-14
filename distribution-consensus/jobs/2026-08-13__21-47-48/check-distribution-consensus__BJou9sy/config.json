@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "/tmp/harbor-check-jm9f_r4f/check-distribution-consensus"
+    },
+    "trial_name": "check-distribution-consensus__BJou9sy",
+    "trials_dir": "jobs/2026-08-13__21-47-48",
+    "agent": {
+        "name": "claude-code",
+        "model_name": "anthropic/claude-opus-4-8"
+    },
+    "job_id": "d1fb4cd3-0b12-48a1-bf8e-7f9434f3de07"
+}

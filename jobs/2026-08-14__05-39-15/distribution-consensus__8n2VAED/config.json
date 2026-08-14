@@ -1,0 +1,9 @@
+{
+    "task": {
+        "path": "distribution-consensus",
+        "source": "Afterquery-distribution-consensus-"
+    },
+    "trial_name": "distribution-consensus__8n2VAED",
+    "trials_dir": "jobs/2026-08-14__05-39-15",
+    "job_id": "e654750e-8ee0-433b-8b4f-22e1db393fb4"
+}

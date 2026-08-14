@@ -1,0 +1,10 @@
+{
+  "results": [
+    {
+      "checks": {},
+      "cost_usd": null,
+      "task_name": "",
+      "error": "Check trial failed with AgentAuthenticationError: Command failed (exit 1): export PATH=\"$HOME/.local/bin:$PATH\"; harbor_claude_code_instruction_b1803b8fb6f04535adf8ae8f8374ae80=\"$HARBOR_CLAUDE_CODE_INSTRUCTION_B1803B8FB6F04535ADF8AE8F8374AE80\"; unset HARBOR_CLAUDE_CODE_INSTRUCTION_B1803B8FB6F04535ADF8AE8F8374AE80; printf \"%s\" \"$harbor_claude_code_instruction_b1803b8fb6f04535adf8ae8f8374ae80\" | claude --verbose --output-format=stream-json --permission-mode=bypassPermissions --print 2>&1 | tee /logs/agent/claude-code.txt\nstdout: {\"type\":\"system\",\"subtype\":\"init\",\"cwd\":\"/app\",\"session_id\":\"6973e0bb-8358-4779-a774-a754b4f44542\",\"tools\":[\"Task\",\"Bash\",\"CronCreate\",\"CronDelete\",\"CronList\",\"Edit\",\"EnterWorktree\",\"ExitWorktree\",\"NotebookEdit\",\"Read\",\"ReportFindings\",\"ScheduleWakeu ... [2420 chars truncated] ... \":\"6973e0bb-8358-4779-a774-a754b4f44542\",\"total_cost_usd\":0,\"usage\":{\"output_tokens_details\":{\"thinking_tokens\":0},\"input_tokens\":0,\"cache_creation_input_tokens\":0,\"cache_read_input_tokens\":0,\"output_tokens\":0,\"server_tool_use\":{\"web_search_requests\":0,\"web_fetch_requests\":0},\"service_tier\":\"standard\",\"cache_creation\":{\"ephemeral_1h_input_tokens\":0,\"ephemeral_5m_input_tokens\":0},\"inference_geo\":\"\",\"iterations\":[],\"speed\":\"standard\"},\"modelUsage\":{},\"permission_denials\":[],\"terminal_reason\":\"api_error\",\"fast_mode_state\":\"off\",\"fast_mode_disabled_reason\":\"sdk_opt_in_required\",\"subtype\":\"success\",\"api_error_status\":null,\"result\":\"Not logged in · Please run /login\",\"type\":\"result\",\"duration_ms\":88,\"uuid\":\"74aaf3e7-9c92-4e26-96d1-b0957b1f01f7\"}\n\nstderr: None\nTrial artifacts: jobs/2026-08-13__21-47-48/check-distribution-consensus__BJou9sy"
+    }
+  ]
+}

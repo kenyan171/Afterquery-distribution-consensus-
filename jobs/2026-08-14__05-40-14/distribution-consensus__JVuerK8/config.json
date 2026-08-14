@@ -1,0 +1,12 @@
+{
+    "task": {
+        "path": "distribution-consensus",
+        "source": "Afterquery-distribution-consensus-"
+    },
+    "trial_name": "distribution-consensus__JVuerK8",
+    "trials_dir": "jobs/2026-08-14__05-40-14",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "8607f008-e705-48fe-8857-60afe9436200"
+}

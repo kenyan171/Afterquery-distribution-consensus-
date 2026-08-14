@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "."
+    },
+    "trial_name": "distribution-consensus__QUg99sp",
+    "trials_dir": "jobs/2026-08-13__21-46-31",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "60f9632c-47bc-48f1-a89d-526dbd384976"
+}

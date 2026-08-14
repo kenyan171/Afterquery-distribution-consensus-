@@ -1,0 +1,30 @@
+artifacts = ["/app/consensus.py"]
+
+[task]
+name = "distribution-consensus/distribution-consensus"
+
+[metadata]
+author_name = "Ted"
+author_email = "tedpadmore@gmail.com"
+difficulty_explanation = "The agent must repair a distributed consensus implementation whose correctness depends on interacting election, term, log-replication, commitment, persistence, and failure-handling invariants. The sealed harness deterministically explores delayed, duplicated, reordered and dropped messages, leader failures, elections, restarts and partitions."
+solution_explanation = "A correct Raft-style implementation maintains monotonic terms, grants votes only to sufficiently up-to-date candidates, validates AppendEntries predecessors, resolves conflicting suffixes, tracks replication progress, commits only entries safely replicated by a quorum, and persists the state required for safe restart."
+verification_explanation = "The verifier imports the submitted implementation into a sealed deterministic simulator. Hidden scenarios execute commands while injecting partitions, crashes, restarts, delayed/duplicated/reordered messages and elections. The verifier checks committed-prefix agreement, persistence of committed commands, quorum commitment and absence of conflicting committed entries."
+category = "Software"
+subcategory = "Systems"
+tags = ["distributed-systems", "consensus", "raft", "debugging", "fault-tolerance"]
+expert_time_estimate_hours = 6
+relevant_experience = "Experience developing and debugging software systems, distributed-state workflows, automated verification tasks, and containerized benchmark environments."
+
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+
+[agent]
+timeout_sec = 3600
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+gpus = 0

@@ -1,0 +1,11 @@
+{
+    "task": {
+        "path": "."
+    },
+    "trial_name": "distribution-consensus__RTAH92K",
+    "trials_dir": "jobs/2026-08-14__05-53-19",
+    "agent": {
+        "name": "nop"
+    },
+    "job_id": "2b4f396e-1375-449e-b604-a0af00546e5b"
+}

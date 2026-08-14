@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/home/codespace/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/single_step.py", line 77, in _run_agent
+    await self._run_agent_phase(
+  File "/home/codespace/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py", line 480, in _run_agent_phase
+    await asyncio.wait_for(
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "/home/codespace/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/base.py", line 175, in wrapper
+    return await fn(self, instruction, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/claude_code.py", line 1771, in run
+    await self.exec_as_agent(
+  File "/home/codespace/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/base.py", line 884, in exec_as_agent
+    return await self._exec(
+           ^^^^^^^^^^^^^^^^^
+  File "/home/codespace/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/base.py", line 851, in _exec
+    raise self._classify_exec_error(command, result)
+harbor.agents.installed.base.AgentAuthenticationError: Command failed (exit 1): export PATH="$HOME/.local/bin:$PATH"; harbor_claude_code_instruction_b1803b8fb6f04535adf8ae8f8374ae80="$HARBOR_CLAUDE_CODE_INSTRUCTION_B1803B8FB6F04535ADF8AE8F8374AE80"; unset HARBOR_CLAUDE_CODE_INSTRUCTION_B1803B8FB6F04535ADF8AE8F8374AE80; printf "%s" "$harbor_claude_code_instruction_b1803b8fb6f04535adf8ae8f8374ae80" | claude --verbose --output-format=stream-json --permission-mode=bypassPermissions --print 2>&1 | tee /logs/agent/claude-code.txt
+stdout: {"type":"system","subtype":"init","cwd":"/app","session_id":"6973e0bb-8358-4779-a774-a754b4f44542","tools":["Task","Bash","CronCreate","CronDelete","CronList","Edit","EnterWorktree","ExitWorktree","NotebookEdit","Read","ReportFindings","ScheduleWakeu ... [2420 chars truncated] ... ":"6973e0bb-8358-4779-a774-a754b4f44542","total_cost_usd":0,"usage":{"output_tokens_details":{"thinking_tokens":0},"input_tokens":0,"cache_creation_input_tokens":0,"cache_read_input_tokens":0,"output_tokens":0,"server_tool_use":{"web_search_requests":0,"web_fetch_requests":0},"service_tier":"standard","cache_creation":{"ephemeral_1h_input_tokens":0,"ephemeral_5m_input_tokens":0},"inference_geo":"","iterations":[],"speed":"standard"},"modelUsage":{},"permission_denials":[],"terminal_reason":"api_error","fast_mode_state":"off","fast_mode_disabled_reason":"sdk_opt_in_required","subtype":"success","api_error_status":null,"result":"Not logged in · Please run /login","type":"result","duration_ms":88,"uuid":"74aaf3e7-9c92-4e26-96d1-b0957b1f01f7"}
+
+stderr: None
